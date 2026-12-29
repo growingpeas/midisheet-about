@@ -45,7 +45,7 @@ Not affiliated with the MIDI Association or with any other sheet music app.
 
 ## Availability
 
-[Sheetkeys on Google Play](https://play.google.com/store/apps/details?id=com.growingpeas.midisheet&referrer=utm_source%3Dgithub%26utm_campaign%3Dsheetkeys-about), Android 12 and later. Product page:
+[Sheetkeys on Google Play](https://play.google.com/store/apps/details?id=com.growingpeas.midisheet&referrer=utm_source%3Dgithub%26utm_campaign%3Dsheetkeys-about), Android 8 and later. Product page:
 [growingpeas.dev/sheetkeys](https://growingpeas.dev/sheetkeys/?utm_source=github&utm_campaign=sheetkeys-about). Privacy policy:
 [growingpeas.dev/sheetkeys/privacy](https://growingpeas.dev/sheetkeys/privacy).
 
